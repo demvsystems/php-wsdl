@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "7c6a06e6f74817208ee545c9ddb2e31c",
+    "content-hash": "cfb6f0e835a479578acfbaf51747bd3e",
     "packages": [
         {
             "name": "dgame/php-ensurance",

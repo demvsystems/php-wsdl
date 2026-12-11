@@ -27,6 +27,7 @@
     },
     "repositories": [
         {
+            "name": "dgame/php-soap",
             "type": "git",
             "url": "git@github.com:demvsystems/php-soap.git"
         }
